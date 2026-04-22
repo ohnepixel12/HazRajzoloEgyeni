@@ -12,4 +12,9 @@ while i<4:
     turtle.left(-90)
     i+=1
 
+turtle.left(45)
+turtle.forward(72)
+turtle.right(90)
+turtle.forward(72)
+
 turtle.done()
